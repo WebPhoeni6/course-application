@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+# Local database and Python cache
+*.sqlite3
+__pycache__/
